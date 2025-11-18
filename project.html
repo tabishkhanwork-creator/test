@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Green Wave Loyalty</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Inter', sans-serif;
+    }
+
+    body {
+      background-color: #f8f8f8;
+      color: #222;
+    }
+
+    header {
+      background-color: #fff;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 2rem;
+      flex-wrap: wrap;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+
+    .logo {
+      font-weight: bold;
+      color: #2fa84f;
+      font-size: 1.0rem;
+      margin-bottom: 0.5rem;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #333;
+    }
+
+    .get-started {
+      background-color: #2fa84f;
+      color: #fff;
+      padding: 0.1rem 1rem;
+      border-radius: 4px;
+    }
+
+    .banner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      padding: 4rem 2rem;
+      background-color: #fff;
+    }
+
+    .text {
+      flex: 1 1 300px;
+      padding: 1rem;
+    }
+
+    .text h1 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .text p {
+      margin-bottom: 1.5rem;
+      color: #555;
+    }
+
+    .text .btn {
+      background-color: #2fa84f;
+      color: white;
+      padding: 0.75rem 1.5rem;
+      margin-right: 1rem;
+      border: none;
+      border-radius: 5px;
+      text-decoration: none;
+      display: inline-block;
+      margin-top: 0.5rem;
+    }
+
+    .image {
+      flex: 1 1 300px;
+      text-align: center;
+      padding: 1rem;
+    }
+
+    .image img {
+      width: 100%;
+      max-width: 400px;
+    }
+
+    .footer-icons {
+      margin-top: 2rem;
+    }
+    .footer-icons img.social-icon {
+  height: 16px;
+  width: 16px;
+  vertical-align: middle;
+  margin-right: 8px;
+}
+
+
+    @media (max-width: 768px) {
+      .banner {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .text h1 {
+        font-size: 2rem;
+      }
+
+      .text p {
+        font-size: 1rem;
+      }
+
+      nav {
+        justify-content: center;
+        width: 100%;
+      }
+
+      header {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .text h1 {
+        font-size: 1.5rem;
+      }
+
+      .text .btn {
+        display: block;
+        margin: 0.5rem auto;
+      }
+    }
+    .top-banner {
+  background-color: #2fa84f;
+  color: white;
+  padding: 0.5rem 1rem;
+  text-align: center;
+  font-size: 0.9rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.store-badge {
+  height: 35px;
+  vertical-align: middle;
+}
+.logo-wrapper {
+  display: flex;
+  
+  align-items: center;
+  gap: 2px;
+}
+
+.logo-wrapper img {
+  width: 40px; 
+  height: 50px;
+}
+
+
+  </style>
+</head>
+<body>
+ <div class="top-banner">
+        <span>Download our app now from your play store</span>
+        <a href="#"><img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Get it on Google Play" class="store-badge"></a>
+        <a href="#"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" class="store-badge"></a>
+      </div> 
+<header>
+   
+    <div class="logo-wrapper">
+        <img src="./logo1.svg" alt="logo">
+        <span>Green Wave Eco Loyalty Card</span>
+      </div>
+      
+  <nav class="logo">
+    <a href="#" style="color: #2fa84f;">Home</a>
+    <a href="#">About</a>
+    <a href="#">Contact Us</a>
+    <a href="#">Pricing</a>
+    <a class="get-started" href="./register.html">Get Started</a>
+  </nav>
+</header>
+
+<section class="banner">
+  <div class="text">
+    
+    <h1>Enjoy massive discounts with GreenWave</h1>
+    <p>Earn rewards for your green actions and spend them on eco-friendly products.</p>
+    <a class="btn" href="./register.html">Get Registered</a>
+    <a class="btn" style="background-color: #ccc; color:#000;" href="./blank.html">Learn More</a>
+    <div class="footer-icons">
+      FOLLOW US:
+         
+      <a href="https://facebook.com" target="_blank">
+        <img src="./fblogo.svg" alt="Facebook" class="social-icon">
+      </a>
+      <a href="https://instagram.com" target="_blank">
+        <img src="./logo.svg" alt="Instagram" class="social-icon">
+      </a>
+      <a href="https://twitter.com" target="_blank">
+        <img src="./twitter.svg" alt="Twitter" class="social-icon">
+      </a>
+      <a href="https://linkedin.com" target="_blank">
+        <img src="./linkden.svg" alt="LinkedIn" class="social-icon">
+      </a>
+      
+
+    </div>
+  </div>
+  <div class="image">
+    <img src="./picture.svg" alt="Eco Illustration" />
+  </div>
+</section>
+
+</body>
+</html>
